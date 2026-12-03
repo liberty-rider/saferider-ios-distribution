@@ -11,7 +11,7 @@
 
 import PackageDescription
 
-let release = "https://github.com/liberty-rider/saferider-ios-distribution/releases/download/1.5.3"
+let release = "https://github.com/liberty-rider/saferider-ios-distribution/releases/download/1.5.4"
 
 let package = Package(
     name: "SafeRider",
@@ -33,14 +33,14 @@ let package = Package(
         )
     ],
     targets: [
-        .binaryTarget(name: "CombineExt", url: "\(release)/CombineExt.xcframework.zip", checksum: "98a862b029c0f060cba69d9d92af537ed2e7db9fbb30e7ea40c35ddf37f116a6"),
-        .binaryTarget(name: "CryptoSwift", url: "\(release)/CryptoSwift.xcframework.zip", checksum: "344d2288310caa6f80141f79fec888a585acc26d4ad823bb87348b4447be7f85"),
-        .binaryTarget(name: "CryptoSwiftResources", url: "\(release)/CryptoSwiftResources.xcframework.zip", checksum: "50778eba9d67c87b46d7eb6fde08d09ba258a1d535c05fdafcd5bd0e2b93f049"),
-        .binaryTarget(name: "DataCompression", url: "\(release)/DataCompression.xcframework.zip", checksum: "5edb94b5fcdf07ff260b5e88ffeaddb7bf955855bcecb4e67974fbe7388197aa"),
-        .binaryTarget(name: "DeviceKit", url: "\(release)/DeviceKit.xcframework.zip", checksum: "13e5f9de3dcb5d7ca8c19f969ec78903590b3a524f1950990db3a1d15b28fc65"),
-        .binaryTarget(name: "onnxruntime", url: "\(release)/onnxruntime.xcframework.zip", checksum: "ed8de99707c18f56820c20bfa5e36ca523114640c42c45abe89b5c1e059cbc22"),
-        .binaryTarget(name: "OnnxRuntimeBindings", url: "\(release)/OnnxRuntimeBindings.xcframework.zip", checksum: "d6925a9a76fb083597e80820aa264072762848e0b767faa94b6d499b120e7133"),
-        .binaryTarget(name: "SafeRider", url: "\(release)/SafeRider.xcframework.zip", checksum: "5868a4f082ee5ac872f823b0425ac3ae36d750223f09848fe95cd0980423f32f"),
-        .binaryTarget(name: "Swinject", url: "\(release)/Swinject.xcframework.zip", checksum: "85a5169bdbd4f8cf3bf611f0e6222f1a43d18c3830ae7d55b81220164af81f40")
+        .binaryTarget(name: "CombineExt", url: "\(release)/CombineExt.xcframework.zip", checksum: "ad343f86b20d39f924944314f57255eabc9cefe98cf21a0f2f47dbedd1affac4"),
+        .binaryTarget(name: "CryptoSwift", url: "\(release)/CryptoSwift.xcframework.zip", checksum: "c91693acdbbb2b2b7db00e937bbc8bb94f513fe07b4495481ac72d9e858bfe21"),
+        .binaryTarget(name: "CryptoSwiftResources", url: "\(release)/CryptoSwiftResources.xcframework.zip", checksum: "73d6be02d2f7f2ea116bde5c9ec0f37b685978e8da4e8fec76f2d83956958e36"),
+        .binaryTarget(name: "DataCompression", url: "\(release)/DataCompression.xcframework.zip", checksum: "662a7d51de3a886ed62bc82783fba4a614c1bc6b1cf26b83b2e7352aa8a87b83"),
+        .binaryTarget(name: "DeviceKit", url: "\(release)/DeviceKit.xcframework.zip", checksum: "609838815d1acf456029daebfac844e933192be445edad95f8a0162c6ba2619c"),
+        .binaryTarget(name: "onnxruntime", url: "\(release)/onnxruntime.xcframework.zip", checksum: "4250b354c4a7a8cf43536ef45e787275a8deaaf1cadf6d4afc634d9c15103d7e"),
+        .binaryTarget(name: "OnnxRuntimeBindings", url: "\(release)/OnnxRuntimeBindings.xcframework.zip", checksum: "0f8ef36f065cd3f92fa927aec607c0990705f3a4bfca662616684289514dcafd"),
+        .binaryTarget(name: "SafeRider", url: "\(release)/SafeRider.xcframework.zip", checksum: "b9407bde8a75d858a8f543e4563db705d7ffaaa172151f64e7beeb560b04f9b3"),
+        .binaryTarget(name: "Swinject", url: "\(release)/Swinject.xcframework.zip", checksum: "64f760148b3a9284d9b52cc41e65b5a0e0c99a49c8b5acb3cb7ea312c8b8db6b")
     ]
 )
